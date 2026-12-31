@@ -1,8 +1,8 @@
 {
-  "version": "1.1",
-  "versionCode": 11,
-  "downloadUrl": "https://github.com/GhostyX84/AniLog/releases/download/V1.1/app-release.apk",
-  "releaseNotes": "🔔 Neu in AniLog 1.1\n\n• Dunkles Update-Fenster\n• Hinweis bei neuen Updates\n• Wartungsbildschirm im AniLog-Stil\n• Schönerer Change Log",
+  "version": "1.2",
+  "versionCode": 12,
+  "downloadUrl": "https://github.com/GhostyX84/AniLog/releases/download/V1.2/app-release.apk",
+  "releaseNotes": "🌸 AniLog 1.2\n\n• Neues Entdecken mit Anime des Tages\n• Vier App-Icons\n• Benachrichtigungen bei neuen Folgen\n• Liste sichern und wiederherstellen\n• Mehr Erfolge und Streaming-Dienste\n• Version im Banner",
   "maintenance": false,
   "maintenanceMessage": ""
 }
