@@ -1,8 +1,8 @@
 {
-  "version": "1.4",
-  "versionCode": 14,
-  "downloadUrl": "https://github.com/GhostyX84/AniLog/releases/download/V1.4/app-release.apk",
-  "releaseNotes": "🌸 AniLog 1.4\n\n• Animes abonnieren mit genauen Terminen\n• Heute neu auf der Startseite\n• Vorgänger und Fortsetzungen\n• Neues Profil und reparierte Erfolge\n• Rückblick zum Teilen\n• Update-Fenster nur noch auf Wunsch",
+  "version": "1.5",
+  "versionCode": 15,
+  "downloadUrl": "https://github.com/GhostyX84/AniLog/releases/download/V1.5/app-release.apk",
+  "releaseNotes": "🌸 AniLog 1.5\n\n• Season-Übersicht und Weiterschauen\n• Charaktere, Sprecher und Watch-Statistik\n• Helles Design und Anime-Quiz\n• Navigationsleiste einstellbar und ausblendbar\n• Heute erschienene Folgen mit ✅\n• Automatische Sicherung",
   "maintenance": false,
   "maintenanceMessage": ""
 }
