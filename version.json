@@ -1,8 +1,8 @@
 {
-  "version": "1.5",
-  "versionCode": 15,
-  "downloadUrl": "https://github.com/GhostyX84/AniLog/releases/download/V1.5/app-release.apk",
-  "releaseNotes": "🌸 AniLog 1.5\n\n• Season-Übersicht und Weiterschauen\n• Charaktere, Sprecher und Watch-Statistik\n• Helles Design und Anime-Quiz\n• Navigationsleiste einstellbar und ausblendbar\n• Heute erschienene Folgen mit ✅\n• Automatische Sicherung",
+  "version": "1.6",
+  "versionCode": 16,
+  "downloadUrl": "https://github.com/GhostyX84/AniLog/releases/download/V1.6/app-release.apk",
+  "releaseNotes": "✨ AniLog 1.6\n\n• Suche mit Filtern und Staffeln zusammengefasst\n• Neue Startseite mit Banner\n• Neuer Kalender mit mehr Infos\n• Cache-Verwaltung\n• Neue Navigation, App-Icons und Maskottchen\n• Flüssigere Startanimation\n• Fehlerkorrekturen und Optimierungen",
   "maintenance": false,
   "maintenanceMessage": ""
 }
